@@ -1,0 +1,31 @@
+product_id,product_name,category,unit_price,cost_price
+P001,Wireless Mouse,Electronics,699,380
+P002,USB  Cable,electronics,249,90
+P003,Bluetooth Speaker,electronics,1999,1100
+P004,Earphones,,899,420
+P005,Power Bank,Electronics,1499,850
+P006,Webcam,ELECTRONICS,2499,1500
+P007,Laptop Stand,accessories,1199,600
+P008,Laptop Sleeve,ACCESSORIES,799,350
+P009,Phone Case,Accessories,399,120
+P010,Backpack,ACCESSORIES,1799,900
+P011,Desk Organizer,Accessories,599,250
+P012,Mouse Pad,Accessories,299,100
+P013,Python Handbook,Books,549,300
+P014,SQL Cookbook,Books,649,350
+P015,Data Science Notes  ,books,449,220
+P016,Aptitude Guide,Books,349,150
+P017,Interview Prep,books,499,240
+P018,Statistics Primer  ,,599,310
+P019,Yoga Mat,Fitness,899,400
+P020,Resistance Bands,Fitness,499,180
+P021,Skipping Rope,FITNESS,249,80
+P022,Water Bottle,Fitness,449,170
+P023,Gym Gloves,Fitness,599,230
+P024,Dumbbell Set  ,fitness,2999,1700
+P025,Notebook Pack,stationery,199,70
+P026,Gel Pens,Stationery,149,45
+P027,Highlighters,Stationery,129,40
+P028,Sticky Notes,Stationery,99,30
+P029,Planner Diary,STATIONERY,349,140
+P030,Whiteboard,stationery,1299,700

@@ -1,0 +1,211 @@
+customer_id,first_name,last_name,email,city,signup_date
+C052,Pooja,Rao,pooja.rao052@example.com,Nagpur,2022-08-05
+C071,Aditya,Joshi,aditya.joshi071@example.com,Mumbai,2022-02-21
+C070,Ishaan,Khan,ISHAAN.KHAN070@EXAMPLE.COM,navi mumbai,2022-09-13
+C161,Aditya,Reddy,aditya.reddy161@example.com,,2022-08-25
+C122,Meera,Khan  ,meera.khan122@example.com,mumbai,2024-03-02
+C001,Ananya,Sharma,ananya.sharma001@example.com,delhi,2022-09-08
+C026,Meera,Nair,meera.nair026@example.com, Delhi  ,2022-03-09
+C117,Ishaan,Das,ishaan.das117@example.com,Mumbai,2023-01-27
+C167,Isha,Nair,isha.nair167@example.com,Navi   Mumbai,2022-01-07
+C140,Neha,Joshi,NEHA.JOSHI140@EXAMPLE.COM, Bengaluru  ,2023-06-08
+C184,Aarav,Singh,aarav.singh184@example.com,Hyderabad,2022-09-02
+C085,Aman,Sharma,aman.sharma085@example.com,mumbai,2023-03-06
+C193,Isha,Das  ,isha.das193@example.com,Pune,2022-12-22
+C098,Ananya,SHAH,ananya.shah098@example.com,mumbai,2024-01-31
+C002,rohan,Reddy,rohan.reddy002@example.com,mumbai,2023-11-24
+C178,Kavya,Joshi,KAVYA.JOSHI178@EXAMPLE.COM,chennai,2022-12-12
+C029,sneha,Reddy,sneha.reddy029@example.com,Bengaluru,2024-02-02
+C183,  Aarav ,IYER,aarav.iyer183@example.com,bengaluru,2024-05-09
+C102,  Vivaan ,Patel,vivaan.patel102@example.com,Nagpur,2024-04-29
+C180,Aditya,Joshi,,Pune,2024-02-07
+C016,Kavya,MEHTA,,Mumbai,2022-02-16
+C194,varun,Nair  ,varun.nair194@example.com,Chennai,2022-03-12
+C053,Varun,Das,varun.das053@example.com,Bengaluru,2024-01-01
+C113,Diya,SHAH,diya.shah113@example.com,bengaluru,2024-06-04
+C060,Meera,Patel,meera.patel060@example.com,Bengaluru,2022-10-13
+C097,Ananya,Shah,ananya.shah097@example.com,hyderabad,2022-09-28
+C010,Kavya,Das,kavya.das010@example.com,chennai,2022-04-15
+C114,Ishaan,DAS,ishaan.das114@example.com,HYDERABAD,2023-02-27
+C058,Rohan,SHARMA,rohan.sharma058@example.com,MUMBAI,2023-12-26
+C008,Aarav,Das,aarav.das008@example.com,Hyderabad,2023-12-16
+C119,Kavya,RAO,,Navi   Mumbai,2022-12-25
+C169,rahul,Verma,rahul.verma169@example.com,bengaluru,2023-05-15
+C156,  Siddharth ,JOSHI,siddharth.joshi156@example.com,Delhi,2024-02-09
+C017,Rohan,Das,   ,Delhi,2022-03-23
+C023,Neha,Nair,neha.nair023@example.com,Delhi,2023-10-18
+C038,Varun,Das,varun.das038@example.com,delhi,2024-02-27
+C105,Neha,Verma,neha.verma105@example.com,nagpur,2023-07-29
+C159,Neha,Patel,,delhi,2022-08-29
+C080,Meera,Sharma  ,meera.sharma080@example.com, Pune  ,2023-08-22
+C154,  Neha ,SINGH,neha.singh154@example.com,Nagpur,2024-04-30
+C109,Diya,Sharma,DIYA.SHARMA109@EXAMPLE.COM,Delhi,2023-01-09
+C136,Ishaan,Singh,ishaan.singh136@example.com, Delhi  ,2023-02-20
+C124,Varun,Gupta,varun.gupta124@example.com,Pune,2022-04-29
+C173,Neha,Shah,neha.shah173@example.com, Hyderabad  ,2023-09-30
+C190,  Priya ,Nair,priya.nair190@example.com,bengaluru,2022-03-19
+C110,vivaan,SHAH,vivaan.shah110@example.com, Chennai  ,2022-08-04
+C036,Neha,VERMA,NEHA.VERMA036@EXAMPLE.COM,delhi,2023-07-21
+C191,Isha,Mehta,ISHA.MEHTA191@EXAMPLE.COM,Bengaluru,2022-04-15
+C083,Aman,PATEL,aman.patel083@example.com, Bengaluru  ,2023-02-18
+C009,Rahul,Gupta,RAHUL.GUPTA009@EXAMPLE.COM,delhi,2022-06-09
+C046,Meera,Joshi,meera.joshi046@example.com,Pune,2022-04-25
+C086,Isha,Singh,isha.singh086@example.com,chennai,2022-09-25
+C047,Karthik,Shah,karthik.shah047@example.com, Delhi  ,2022-09-03
+C133,Rahul,Gupta,,Nagpur,2023-12-15
+C055,Pooja,JOSHI,pooja.joshi055@example.com,,2022-09-11
+C139,Isha,SINGH,isha.singh139@example.com,,2023-04-22
+C088,  Sneha ,Nair,,hyderabad,2023-11-19
+C149,ananya,Das,ananya.das149@example.com, Nagpur  ,2022-08-13
+C163,Kavya,PATEL,kavya.patel163@example.com,nagpur,2023-02-22
+C100,Aman,Iyer,aman.iyer100@example.com,Chennai,2022-07-28
+C152,Diya,Das,diya.das152@example.com,Navi   Mumbai,2023-11-15
+C045,Pooja,Shah,pooja.shah045@example.com,Pune,2023-09-06
+C027,Kavya,Shah,kavya.shah027@example.com,Chennai,2022-08-06
+C175,Isha,Kulkarni,,Pune,2022-03-27
+C090,Aditya,Sharma,aditya.sharma090@example.com,,2023-09-29
+C160,Sneha,Gupta  ,sneha.gupta160@example.com,Chennai,2023-07-08
+C057,Isha,Verma,isha.verma057@example.com, bangalore ,2023-08-26
+C107,diya,Verma,   ,Pune,2024-05-04
+C137,  Varun ,Rao,varun.rao137@example.com,pune,2022-11-08
+C172,Priya,Mehta,priya.mehta172@example.com,hyderabad,2024-05-10
+C126,Ananya,Singh,, Nagpur  ,2022-12-20
+C082, POOJA,Patel,pooja.patel082@example.com,hyderabad,2022-03-12
+C145,Rohan,Joshi,rohan.joshi145@example.com,Mumbai,2023-04-12
+C187,Karthik,Reddy,karthik.reddy187@example.com, Mumbai  ,2024-03-07
+C195,Pooja,KULKARNI,pooja.kulkarni195@example.com,Chennai,2022-01-13
+C022,Ishaan,VERMA,, bangalore ,2022-06-17
+C174,Varun,Sharma,varun.sharma174@example.com,Nagpur,2023-08-30
+C103, SNEHA,Sharma,sneha.sharma103@example.com,pune,2022-12-08
+C007,Neha,Singh,neha.singh007@example.com, Delhi  ,2024-04-08
+C030,Varun,Verma,varun.verma030@example.com,delhi,2024-02-04
+C151,Varun,IYER,varun.iyer151@example.com,Mumbai,2023-04-13
+C089,Arjun,Joshi,arjun.joshi089@example.com,CHENNAI,2024-02-09
+C034,Ishaan,Das,,Nagpur,2023-09-03
+C135,Rahul,Kulkarni,RAHUL.KULKARNI135@EXAMPLE.COM,Nagpur,2023-11-25
+C077,rahul,Mehta,rahul.mehta077@example.com,Navi   Mumbai,2022-06-08
+C004,Aarav,Patel,aarav.patel004@example.com,,2022-08-27
+C188,Ishaan,KHAN,,Mumbai,2023-08-16
+C040,Ishaan,Joshi,ishaan.joshi040@example.com,Pune,2024-01-10
+C197,Rahul,GUPTA,rahul.gupta197@example.com,Navi Mumbai,2023-12-26
+C054,Arjun,Nair  ,arjun.nair054@example.com,chennai,2023-03-25
+C015,  Varun ,KHAN,varun.khan015@example.com,Chennai,2023-08-15
+C134,Arjun,Verma,arjun.verma134@example.com,Hyderabad,2022-07-16
+C123,Sneha,Gupta,sneha.gupta123@example.com,NAGPUR,2023-11-27
+C048,Vivaan,Iyer  ,VIVAAN.IYER048@EXAMPLE.COM,Mumbai,2022-03-29
+C162,Priya,MEHTA,priya.mehta162@example.com, Hyderabad  ,2023-12-25
+C165,Vivaan,Iyer,vivaan.iyer165@example.com,Nagpur,2023-02-03
+C106,Aarav,Patel,AARAV.PATEL106@EXAMPLE.COM,mumbai,2023-12-09
+C168,Karthik,KHAN,karthik.khan168@example.com,Nagpur,2024-05-23
+C171,Aarav,Nair,   ,chennai,2023-11-16
+C063,Siddharth,Das,siddharth.das063@example.com,,2022-07-14
+C184, AARAV,Singh,aarav.singh184@example.com,Hyderabad,2022-09-02
+C147,Priya,Joshi,priya.joshi147@example.com,Nagpur,2022-09-07
+C065,Rahul,Nair,rahul.nair065@example.com,Navi Mumbai,2024-06-03
+C044,Karthik,Das,karthik.das044@example.com, Hyderabad  ,2023-07-07
+C076,Sneha,Shah,sneha.shah076@example.com,navi mumbai,2022-10-20
+C039,Meera,PATEL,meera.patel039@example.com,Delhi,2023-03-22
+C095,Neha,Rao,neha.rao095@example.com,Delhi,2023-09-19
+C112,Varun,Shah,varun.shah112@example.com,Nagpur,2023-09-28
+C131,Meera,KULKARNI,,Mumbai,2024-01-08
+C021,Sneha,Mehta,sneha.mehta021@example.com,mumbai,2023-09-16
+C186,  Kavya ,Joshi,kavya.joshi186@example.com,delhi,2024-02-25
+C181,Varun,Sharma,varun.sharma181@example.com,chennai,2022-08-18
+C042,Ananya,RAO,ananya.rao042@example.com,delhi,2024-05-11
+C125,Sneha,Reddy,sneha.reddy125@example.com, Delhi  ,2022-02-09
+C066,Vivaan,Kulkarni,vivaan.kulkarni066@example.com,Mumbai,2022-03-04
+C115,Aarav,Reddy  ,aarav.reddy115@example.com,Chennai,2024-03-12
+C078,Kavya,Khan,kavya.khan078@example.com, bangalore ,2022-03-01
+C020,Karthik,Gupta,karthik.gupta020@example.com,Bangalore,2023-11-18
+C059,vivaan,Iyer,vivaan.iyer059@example.com,Mumbai,2022-02-02
+C067,Priya,Mehta,priya.mehta067@example.com,Chennai,2024-03-30
+C061,Siddharth,Iyer  ,siddharth.iyer061@example.com, Hyderabad  ,2024-01-11
+C143,Rohan,Kulkarni  ,rohan.kulkarni143@example.com,delhi,2022-08-19
+C043,Pooja,Singh,pooja.singh043@example.com, bangalore ,2022-06-06
+C092,Kavya,Verma,KAVYA.VERMA092@EXAMPLE.COM, Delhi  ,2022-05-16
+C018,Rohan,Rao,rohan.rao018@example.com,mumbai,2023-01-25
+C005,Pooja,SINGH,pooja.singh005@example.com,Pune,2023-07-29
+C179,Priya,Khan,PRIYA.KHAN179@EXAMPLE.COM,nagpur,2022-09-16
+C011,Aditya,Nair,aditya.nair011@example.com,Mumbai,2023-01-03
+C129,Rahul,SHARMA,RAHUL.SHARMA129@EXAMPLE.COM,Bengaluru,2023-01-08
+C166,  Isha ,Mehta,,Pune,2024-05-27
+C051,Siddharth,Verma,siddharth.verma051@example.com,Hyderabad,2022-09-29
+C200,Varun,Das,varun.das200@example.com,Navi   Mumbai,2023-04-22
+C155,Varun,Joshi,varun.joshi155@example.com,,2024-02-01
+C087,Kavya,Kulkarni,,Chennai,2022-09-02
+C096,Pooja,Sharma,pooja.sharma096@example.com,Delhi,2023-11-11
+C177,Vivaan,Khan,vivaan.khan177@example.com,nagpur,2022-12-02
+C199,Pooja,Kulkarni,pooja.kulkarni199@example.com,delhi,2023-09-23
+C033,Vivaan,RAO,vivaan.rao033@example.com,mumbai,2022-06-06
+C031,Isha,Nair,isha.nair031@example.com,NAGPUR,2023-01-06
+C072,Varun,Rao,varun.rao072@example.com,pune,2022-04-06
+C141,  Siddharth ,Das,siddharth.das141@example.com,Hyderabad,2023-11-06
+C081, SIDDHARTH,Verma,siddharth.verma081@example.com,hyderabad,2022-02-28
+C176,Rahul,Reddy,,Navi   Mumbai,2022-07-06
+C196,  Rahul ,Rao,rahul.rao196@example.com,,2022-04-19
+C019,Sneha,Joshi,sneha.joshi019@example.com,Chennai,2022-06-16
+C164,Meera,Verma,meera.verma164@example.com,Navi   Mumbai,2023-03-02
+C142,Aditya,Khan,aditya.khan142@example.com,Chennai,2022-04-06
+C093,Karthik,Shah,karthik.shah093@example.com,Mumbai,2024-06-19
+C050,varun,DAS,varun.das050@example.com,Hyderabad,2022-05-12
+C195, POOJA,KULKARNI,pooja.kulkarni195@example.com,Chennai,2022-01-13
+C146,Rahul,Shah,RAHUL.SHAH146@EXAMPLE.COM,Bengaluru,2024-01-06
+C014,Ananya,Shah,ananya.shah014@example.com,Nagpur,2022-03-22
+C103,sneha,Sharma,sneha.sharma103@example.com,pune,2022-12-08
+C012,  Karthik ,Singh  ,,delhi,2024-04-06
+C157,Rohan,Rao  ,rohan.rao157@example.com,delhi,2024-02-24
+C104,Diya,Kulkarni,diya.kulkarni104@example.com,Delhi,2022-06-15
+C094,Rohan,Gupta,rohan.gupta094@example.com, Delhi  ,2022-06-11
+C068,Ananya,Iyer,ananya.iyer068@example.com, bangalore ,2022-07-14
+C035,Aditya,NAIR,aditya.nair035@example.com,NAGPUR,2023-09-03
+C111,Rohan,Kulkarni  ,rohan.kulkarni111@example.com,MUMBAI,2022-12-29
+C034, ISHAAN,Das,,Nagpur,2023-09-03
+C003,Varun,PATEL,VARUN.PATEL003@EXAMPLE.COM,Nagpur,2022-02-02
+C138,Arjun,IYER,arjun.iyer138@example.com,Nagpur,2024-03-15
+C074,siddharth,Iyer  ,siddharth.iyer074@example.com,nagpur,2022-03-02
+C121,Aarav,Kulkarni,AARAV.KULKARNI121@EXAMPLE.COM,Bengaluru,2023-02-13
+C153,Pooja,Verma,pooja.verma153@example.com,chennai,2024-02-13
+C127,meera,Nair,meera.nair127@example.com,mumbai,2023-01-30
+C073,Rohan,Reddy,rohan.reddy073@example.com,Nagpur,2023-05-13
+C170,Rohan,Khan,ROHAN.KHAN170@EXAMPLE.COM, Nagpur  ,2023-05-13
+C198,Diya,Nair,diya.nair198@example.com,hyderabad,2024-01-22
+C091,Isha,Patel,   , Mumbai  ,2023-07-05
+C150,Ishaan,DAS,ishaan.das150@example.com,Navi   Mumbai,2022-02-21
+C056,Rohan,PATEL,rohan.patel056@example.com, Chennai  ,2022-01-22
+C089, ARJUN,Joshi,arjun.joshi089@example.com,CHENNAI,2024-02-09
+C118,Vivaan,Rao  ,vivaan.rao118@example.com,Navi   Mumbai,2022-08-16
+C130,Rahul,Patel,rahul.patel130@example.com,CHENNAI,2023-10-01
+C101,Sneha,VERMA,   ,Navi   Mumbai,2022-09-15
+C024,varun,Iyer  ,varun.iyer024@example.com,chennai,2024-05-13
+C006,Kavya,Mehta,kavya.mehta006@example.com,NAGPUR,2022-08-14
+C182,  Aditya ,Das,aditya.das182@example.com,Pune,2024-02-12
+C079,Isha,Mehta,isha.mehta079@example.com,pune,2024-02-05
+C189,Aarav,Shah,aarav.shah189@example.com, Delhi  ,2023-08-13
+C188, ISHAAN,KHAN,,Mumbai,2023-08-16
+C095, NEHA,Rao,neha.rao095@example.com,Delhi,2023-09-19
+C128,isha,Iyer,isha.iyer128@example.com, Delhi  ,2022-02-15
+C192,Arjun,Rao,arjun.rao192@example.com,MUMBAI,2024-03-26
+C049,Siddharth,RAO,   ,Mumbai,2024-02-18
+C081,Siddharth,Verma,siddharth.verma081@example.com,hyderabad,2022-02-28
+C185,Diya,Joshi,diya.joshi185@example.com,mumbai,2023-08-01
+C148,Diya,Kulkarni  ,diya.kulkarni148@example.com,pune,2024-02-08
+C084,Ananya,Shah,ananya.shah084@example.com,Bengaluru,2023-08-16
+C041,Sneha,Verma,SNEHA.VERMA041@EXAMPLE.COM,hyderabad,2023-06-04
+C037, AARAV,Kulkarni,aarav.kulkarni037@example.com,mumbai,2023-11-30
+C108,Karthik,Singh,karthik.singh108@example.com,hyderabad,2023-03-17
+C158,Pooja,JOSHI,pooja.joshi158@example.com,Bengaluru,2022-10-09
+C099,Varun,REDDY,varun.reddy099@example.com,delhi,2022-10-16
+C075,Ishaan,Nair  ,ishaan.nair075@example.com,pune,2023-02-04
+C013,Vivaan,Mehta,VIVAAN.MEHTA013@EXAMPLE.COM,Navi Mumbai,2023-07-04
+C025,vivaan,Iyer,vivaan.iyer025@example.com,Pune,2024-04-04
+C037,Aarav,Kulkarni,aarav.kulkarni037@example.com,mumbai,2023-11-30
+C064,Ananya,Patel,ananya.patel064@example.com,Nagpur,2022-12-29
+C116,Rahul,Das,, Bengaluru  ,2022-10-01
+C069,Varun,Joshi,varun.joshi069@example.com,Hyderabad,2023-03-09
+C032,rohan,Reddy  ,rohan.reddy032@example.com,Navi   Mumbai,2022-04-04
+C120,Arjun,Rao  ,arjun.rao120@example.com,Bangalore,2022-08-17
+C062,Isha,Singh,isha.singh062@example.com,Navi   Mumbai,2022-09-06
+C082,Pooja,Patel,pooja.patel082@example.com,hyderabad,2022-03-12
+C028,Siddharth,NAIR,siddharth.nair028@example.com,navi mumbai,2022-05-27
+C144,Kavya,Reddy,kavya.reddy144@example.com,pune,2022-02-17
+C132,Arjun,Verma,arjun.verma132@example.com,Delhi,2023-11-14
