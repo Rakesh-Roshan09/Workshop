@@ -1,0 +1,14 @@
+Date Table =
+ADDCOLUMNS(
+    CALENDARAUTO(),
+    "Year",               YEAR([Date]),
+    "Quarter",            "Q" & QUARTER([Date]),
+    "Month Number",       MONTH([Date]),
+    "Month Name",         FORMAT([Date], "MMMM"),
+    "Month Short",        FORMAT([Date], "MMM"),
+    "Year-Month",         YEAR([Date]) & "-" & FORMAT(MONTH([Date]), "00"),
+    "Day",                DAY([Date]),
+    "Day of Week Number", WEEKDAY([Date], 2),
+    "Day Name",           FORMAT([Date], "dddd"),
+    "Day Type",           IF(WEEKDAY([Date], 2) >= 6, "Weekend", "Weekday")
+)
